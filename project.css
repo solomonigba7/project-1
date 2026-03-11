@@ -1,0 +1,92 @@
+body{
+  background-color:papayawhip;
+  line-height: 3rem;
+  justify-items: center;
+}
+
+.container{
+  border: 2px solid;
+  width: 30%;
+  text-align: center;
+  margin-top: 18rem;
+    
+}
+
+
+
+.btn1:hover{
+  color: blue;
+}
+.btn2:hover{
+  color: blue;
+}
+
+.btn3:hover{
+  color: blue;
+}
+
+.btn4:hover{
+  color: blue
+}
+.btn1:active{
+  transform: scale(1.1);
+}
+
+.btn2:active{
+  transform: scale(1.1);
+}
+
+.btn3:active{
+  transform: scale(1.1);
+}
+
+.btn4:active{
+  transform: scale(1.1);
+}
+
+
+.btn1{
+    background-color:peru;
+    color: aliceblue;
+    border-radius: 4rem;
+    width: 30%;
+    height: 15%;
+    padding: .5rem;
+    cursor: pointer;
+    
+}
+
+
+.btn2{
+  
+    background-color:teal;
+    color: white;
+    border-radius: 4rem;
+    width: 30%;
+    height: 15%;
+    padding: .5rem;
+    cursor: pointer;
+    
+}
+.btn3{
+    background-color:peru;
+    color: aliceblue;
+    border-radius: 4rem;
+    width: 30%;
+    height: 15%;
+    padding: .5rem;
+    cursor: pointer;
+  }
+
+    .btn4{
+    background-color:tan;
+    color: white;
+    border-radius: 4rem;
+    width: 30%;
+    height: 15%;
+    padding: .5rem;
+    cursor: pointer;
+  }
+
+
+
